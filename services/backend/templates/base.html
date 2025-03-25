@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{% block title %}Ультралак{% endblock title %}</title>
+	<link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="main">
+    {% include "_header.html" %}
+
+    {% block content %}
+    <section id="main-image">
+    	<div id="main-image-text">
+    		<h1 id="main-h1">Ultralack</h1>
+    		<p id="main-p">Подзаголовок, который задает контекст, предоставляет дополнительную информацию о веб-сайте.</p>
+    		<button id="main-button" class="openPopup">Связаться с нами</button>
+    	</div>
+    </section>
+    <section id="product-section">
+    	<h2 id="product-h2">Продукты</h2>
+        <div id="product-container">
+            <ul id="product-list">
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/product1.jpg') }}">
+                        <a href="categories/1">
+                            <div class="overlay">
+                                <div class="text">Глянцевые и матовые лаки</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/product1.jpg') }}">
+                        <a href="#">
+                            <div class="overlay">
+                                <div class="text">Товар 2</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/product2.jpg') }}">
+                        <a href="#">
+                            <div class="overlay">
+                                <div class="text">Товар 3</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/product3.jpg') }}">
+                        <a href="#">
+                            <div class="overlay">
+                                <div class="text">Товар 4</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/building.jpg') }}">
+                        <a href="#">
+                            <div class="overlay">
+                                <div class="text">Товар 5</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="product" id="product-test">
+                        <a href="#">
+                            <div class="overlay">
+                                <div class="text">Товар 6</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section id="about">
+        <div id="about-image">
+            <p id="about-h1"><b>ULTRALACK:</b> всем лакам лак!</p>
+        </div>
+        <div id="product-container">
+            <ul id="quality-list">
+                <li>
+            		<div class="quality">
+            			<h4>Скорость</h4>
+            			<p>Информация о положительном качестве компании.</p>
+                        <img src="{{ url_for('static', path='/quality1.png') }}" width="80" height="80">
+            		</div>
+                </li>
+                <li>
+            		<div class="quality">
+            			<h4>Цена</h4>
+            			<p>Информация о положительном качестве компании.</p>
+                        <img src="{{ url_for('static', path='/quality1.png') }}" width="80" height="80">
+            		</div>
+                </li>
+                <li>
+            		<div class="quality">
+            			<h4>Качество</h4>
+            			<p>Информация о положительном качестве компании.</p>
+                        <img src="{{ url_for('static', path='/quality1.png') }}" width="80" height="80">
+            		</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section id="news-section">
+        <h2 id="news-h2">Последние новости</h2>
+        <div class="news-container">
+            <div class="news-item">
+                <div class="news-item-text">
+                    <h2><a href="#">Новость #1</a></h2>
+                    <p>Краткое содержание новости.</p>
+                </div>
+                <div class="news-item-image">
+                    <img src="{{ url_for('static', path='/news1.jpg') }}" alt="Изображение новости">
+                </div>
+            </div>
+            <div class="news-item">
+                <div class="news-item-image">
+                    <img src="{{ url_for('static', path='/news1.jpg') }}" alt="Изображение новости">
+                </div>
+                <div class="news-item-text">
+                    <h2><a href="#">Новость #2</a></h2>
+                    <p>Краткое содержание новости.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <div class="news-item-text">
+                    <h2><a href="#">Новость #3</a></h2>
+                    <p>Краткое содержание новости.</p>
+                </div>
+                <div class="news-item-image">
+                    <img src="{{ url_for('static', path='/news1.jpg') }}" alt="Изображение новости">
+                </div>
+            </div>
+            <div class="news-item">
+                <div class="news-item-image">
+                    <img src="{{ url_for('static', path='/news1.jpg') }}" alt="Изображение новости">
+                </div>
+                <div class="news-item-text">
+                    <h2><a href="#">Новость #4</a></h2>
+                    <p>Краткое содержание новости.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    {% endblock content %}
+
+    {% include "_footer.html" %}
+    <script src="{{ url_for('static', path='/script.js') }}"></script>
+</body>
+</html>

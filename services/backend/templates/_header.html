@@ -1,0 +1,42 @@
+	<header>
+		<nav id="nav-wide">
+        	<div id="logo">
+        		<a href="/">
+                    <img src="{{ url_for('static', path='/logo-bw.png') }}" height="118" width="118">
+                </a>
+        	</div>
+        	<ul>
+        		<li><a href="#">Товары</a></li>
+          		<li><a href="#">О&nbsp;нас</a></li>
+          		<li><a href="#">Новости</a></li>
+          		<li><a href="#">Контакты</a></li>
+          		<li><a href="#">
+                    <button class="openPopup">Сделать заказ</button></a>
+                    <div id="popup" class="popup">
+                        <div class="popup-content">
+                            <h2>Contact Form</h2>
+                            <p>Please contact through phone.</p>
+                            <button class="closePopup">Close</button>
+                        </div>
+                    </div>
+                </li>
+        	</ul>
+      	</nav>
+        <nav id="nav-narrow">
+            <div class="topnav">
+                <a href="#home" class="active">Ultralack</a>
+                <!-- Navigation links (hidden by default) -->
+                <div id="myLinks">
+                    <a href="#news">Товары</a>
+                    <a href="#contact">О нас</a>
+                    <a href="#about">Новости</a>
+                    <a href="#about">Контакты</a>
+                </div>
+                <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+

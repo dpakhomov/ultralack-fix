@@ -1,58 +1,6 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Ультралак</title>
-	<link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-</head>
-<body class="main">
-	<header>
-		<nav id="nav-wide">
-        	<div id="logo">
-        		<a href="/">
-                    <img src="{{ url_for('static', path='/logo-bw.png') }}" height="118" width="118">
-                </a>
-        	</div>
-        	<ul>
-        		<li><a href="#">Товары</a></li>
-          		<li><a href="#">О&nbsp;нас</a></li>
-          		<li><a href="#">Новости</a></li>
-          		<li><a href="#">Контакты</a></li>
-          		<li><a href="#">
-                    <button class="openPopup">Сделать заказ</button></a>
-                    <div id="popup" class="popup">
-                        <div class="popup-content">
-                            <h2>Contact Form</h2>
-                            <p>Please contact through phone.</p>
-                            <button class="closePopup">Close</button>
-                        </div>
-                    </div>
-                </li>
-        	</ul>
-      	</nav>
-        <nav id="nav-narrow">
-            <div class="topnav">
-                <a href="#home" class="active">Ultralack</a>
-                <!-- Navigation links (hidden by default) -->
-                <div id="myLinks">
-                    <a href="#news">Товары</a>
-                    <a href="#contact">О нас</a>
-                    <a href="#about">Новости</a>
-                    <a href="#about">Контакты</a>
-                </div>
-                <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
-                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-                    <i class="fa fa-bars"></i>
-                </a>
-            </div>
-        </nav>
-    </header>
+{% extends "base.html" %}
 
+{% block content %}
     <section id="main-image-category1">
     	<div id="main-image-text">
     		<h1 id="main-h1-category1">Глянцевые и матовые лаки для печатных машин</h1>
@@ -64,39 +12,4 @@
         <p>УФ-лаки для офсетной печати используются для улучшения общего вида продукции. Они обеспечивают более яркие и сочные цвета, а также могут использоваться для создания специальных эффектов, таких как рельеф, текстура или блеск.</p>
         <p>УФ-лак для флексопечати позволяет получить более гладкую и блестящую поверхность, что делает продукцию более привлекательной. Он также устойчив к истиранию, что продлевает срок службы изделия. УФ-лаки также обладают хорошей адгезией к различным видам материалов, таким как бумага, картон и пластик.</p>
     </section>
-    <section id="map">
-        <div class="map-container">
-            <div class="map-overlay">
-                <h2>Мы на карте</h2>
-                <p>Адрес: г. Москва, ул. Ленина, д. 100</p>
-                <p>Телефон: +7 (000) 000-00-00</p>
-            </div>
-            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A3ca4f340882c44b3abadb760add7631b20b8e4cf1195fd718ee83bbf89dc9fad&amp;width=100%25&amp;height=383&amp;lang=ru_RU&amp;scroll=true"></script>
-        </div>
-    </section>
-
-    <footer>
-    	<nav>
-    		<div id="footer-logo"><a href="/"><img src="{{ url_for('static', path='/logo.png') }}"></a></div>
-            <ul id="footer-items">
-        		<li class="footer-column">
-        			<h4 id="footer-products-header">Товары</h4>
-        			<ul>
-        				<li><a href="categories/1">Глянцевые и матовые лаки</a></li>
-        				<li><a href="#">Категория #2</a></li>
-        				<li><a href="#">Категория #3</a></li>
-        			</ul>
-        		</li>
-                <li class="footer-column">
-            		<ul>
-            			<li><a href="#">О нас</a></li>
-            			<li><a href="#">Новости</a></li>
-            			<li><a href="#">Контакты</a></li>
-            		</ul>
-                </li>
-            </ul>
-    	</nav>
-    </footer>
-    <script src="{{ url_for('static', path='/script.js') }}"></script>
-</body>
-</html>
+{% endblock content %}
