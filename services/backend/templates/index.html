@@ -9,6 +9,7 @@
     		<button id="main-button" class="openPopup">Связаться с нами</button>
     	</div>
     </section>
+    
     <section id="product-section">
     	<h2 id="product-h2">Продукты</h2>
         <div id="product-container">
@@ -28,7 +29,7 @@
                         <img src="{{ url_for('static', path='/product1.jpg') }}">
                         <a href="#">
                             <div class="overlay">
-                                <div class="text">Товар 2</div>
+                                <div class="text">Полиуретановые материалы</div>
                             </div>
                         </a>
                     </div>
@@ -38,7 +39,7 @@
                         <img src="{{ url_for('static', path='/product2.jpg') }}">
                         <a href="#">
                             <div class="overlay">
-                                <div class="text">Товар 3</div>
+                                <div class="text">Акриловые материалы</div>
                             </div>
                         </a>
                     </div>
@@ -48,7 +49,7 @@
                         <img src="{{ url_for('static', path='/product3.jpg') }}">
                         <a href="#">
                             <div class="overlay">
-                                <div class="text">Товар 4</div>
+                                <div class="text">Полиэфирные материалы</div>
                             </div>
                         </a>
                     </div>
@@ -58,7 +59,7 @@
                         <img src="{{ url_for('static', path='/building.jpg') }}">
                         <a href="#">
                             <div class="overlay">
-                                <div class="text">Товар 5</div>
+                                <div class="text">Морилки, эмали, пасты и патины</div>
                             </div>
                         </a>
                     </div>
@@ -67,14 +68,38 @@
                     <div class="product" id="product-test">
                         <a href="#">
                             <div class="overlay">
-                                <div class="text">Товар 6</div>
+                                <div class="text">Материалы на водной основе</div>
                             </div>
                         </a>
                     </div>
                 </li>
             </ul>
+{# comment 
+            Должно быть так:
+            (+ добавить категории
+                Спецэффекты, металлики и перламутры
+                Вспомогательные и другие материалы
+                Материалы УФ отверждения
+            )
+
+            <ul>
+            {% for category in categories %}
+                <li>
+                    <div class="product">
+                        <img src="{{ url_for('static', path='/building.jpg') }}"> // or id="category-{{id}}" and with css(#product-test)
+                        <a href="{{ category.url (== 'categories/' + category.id) }}">
+                            <div class="overlay">
+                                <div class="text">{{ category.short_name }}</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+            {% endfor %}
+            </ul>
+   endcomment #}
         </div>
     </section>
+
     <section id="about">
         <div id="about-image">
             <p id="about-h1"><b>ULTRALACK:</b> всем лакам лак!</p>
@@ -105,6 +130,7 @@
             </ul>
         </div>
     </section>
+
     <section id="news-section">
         <h2 id="news-h2">Последние новости</h2>
         <div class="news-container">
@@ -144,6 +170,19 @@
                     <p>Краткое содержание новости.</p>
                 </div>
             </div>
+{# comment 
+        {% for news in topnews %}
+            <div class="news-item">
+                <div class="news-item-image">
+                    <img src="{{ url_for('static', path=news.image_file) }}" alt="{{ news.image_alt }}">
+                </div>
+                <div class="news-item-text">
+                    <h2><a href="#">{{ news.title }}</a></h2>
+                    <p>{{ news.lead }}</p>
+                </div>
+            </div>
+        {% endfor %}
+   endcomment #}
         </div>
     </section>
 {% endblock content %}
