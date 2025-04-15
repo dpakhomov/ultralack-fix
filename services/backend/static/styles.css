@@ -296,9 +296,7 @@ footer > nav > ul > li {
 }
 
 #product-test {
-  background: url("product3.jpg");
-  background-size: contain;
-  background-repeat: no-repeat;
+  background: no-repeat center/contain url("product3.jpg");
   border-radius: 5px;
 }
 
