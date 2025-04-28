@@ -12,13 +12,6 @@
           		<li><a href="#">Контакты</a></li>
           		<li><a href="#">
                     <button class="openPopup">Сделать заказ</button></a>
-                    <div id="popup" class="popup">
-                        <div class="popup-content">
-                            <h2>Contact Form</h2>
-                            <p>Please contact through phone.</p>
-                            <button class="closePopup">Close</button>
-                        </div>
-                    </div>
                 </li>
         	</ul>
       	</nav>
@@ -26,7 +19,7 @@
             <div class="topnav">
                 <a href="#home" class="active">Ultralack</a>
                 <!-- Navigation links (hidden by default) -->
-                <div id="myLinks">
+                <div id="narrowMenu">
                     <a href="#news">Товары</a>
                     <a href="#contact">О&nbsp;нас</a>
                     <a href="#about">Новости</a>
@@ -38,5 +31,36 @@
                 </a>
             </div>
         </nav>
+        <div id="contactForm" class="popup">
+            <div class="popup-content">
+                <div class="container">
+                  <form action="">
+                    <h2>Свяжитесь с нами</h2>
+                    <p>(* - необязательные для заполнения поля)</p>
+                    <label for="fname">Имя</label>
+                    <input type="text" id="fname" name="firstname" placeholder="Ваше имя..">
+
+                    <label for="lname">Фамилия</label>
+                    <input type="text" id="lname" name="lastname" placeholder="Ваша фамилия..">
+
+                    <label for="communication">Предпочитаемая форма связи</label>
+                    <select id="communication" name="communication">
+                      <option value="email">Почта</option>
+                      <option value="phone">Телефон</option>
+                      <option value="telegram">Телеграм</option>
+                    </select>
+
+                    <label for="contact">Контакты</label>
+                    <input type="text" id="contact" name="contact" placeholder="Ваша почта, номер телефона, телеграм id..">
+
+                    <label for="message">Сообщение*</label>
+                    <textarea id="message" name="message" placeholder="Ваше сообщение.." style="height:200px"></textarea>
+
+                    <input type="submit" value="Отправить">
+
+                  </form>
+                </div>
+            </div>
+        </div>
     </header>
 

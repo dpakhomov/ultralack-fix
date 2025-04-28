@@ -336,7 +336,7 @@ footer > nav > ul > li {
   font-weight: 500;
 }
 
-#quality-container {
+#quality-container {  /* differs from Maya's version */
   text-align: center;
   place-items: center;
   place-content: center;
@@ -478,6 +478,8 @@ footer > nav > ul > li {
   border-radius: 5px;
   text-align: center;
   z-index: 1001;
+  max-height: 100%;
+  min-width: 450px;
 }
 
 .openPopup {
@@ -531,12 +533,50 @@ footer > nav > ul > li {
 }
 
 #product-info {
-  padding: 30px 0;
+  padding: 60px 0;
   justify-items: center;
 }
 
 #product-info p {
-  padding: 10px 40px;
+  padding: 10px 10%;
   font-size: 1.2em;
   max-width: 900px;
+}
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px; 
+  border: 1px solid #ccc;
+  border-radius: 4px; 
+  box-sizing: border-box;
+  margin-top: 6px; 
+  margin-bottom: 16px; 
+  resize: vertical 
+}
+
+input[type=submit] {
+  background-color: #333;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: rgba(156, 18, 23, 1);
+}
+
+label {
+  display: block;
+}
+
+form {
+  max-height: 500px; 
+  overflow-y: auto; 
+  padding-right: 15px; 
+}
+
+form p {
+  font-weight: 100;
 }
