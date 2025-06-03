@@ -10,3 +10,17 @@ services:
     volumes:
       - ./services/backend:/app
     command: uvicorn src.main:app --reload --host 0.0.0.0 --port 5000
+
+  db:
+    image: postgres:17.4
+    expose:
+      - 5432
+    environment:
+      - POSTGRES_USER=ultralack_test
+      - POSTGRES_PASSWORD=ultralack_test
+      - POSTGRES_DB=ultralack_test
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
